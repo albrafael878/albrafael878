@@ -3,7 +3,7 @@
 Desenvolvo **sistemas, sites e automações** para resolver problemas reais, do pequeno negócio ao setor público.
 Servidor público da área de segurança · Bacharel em Direito · Formando em Ciência da Computação e Ciências Contábeis.
 
-🌐 **Portfólio:** [albrafael878.github.io](https://albrafael878.github.io) · 💼 [LinkedIn](https://linkedin.com/in/rafael-albuquerque-bb9573112)
+**Portfólio:** [albrafael878.github.io](https://albrafael878.github.io) · [LinkedIn](https://linkedin.com/in/rafael-albuquerque-bb9573112)
 
 ## Sistemas para testar no navegador
 | Sistema | O que faz |
